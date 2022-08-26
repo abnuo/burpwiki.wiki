@@ -1,0 +1,1 @@
+Burpwiki is a happy wiki for good and nice things and not evil things and horrible things and awful things and
